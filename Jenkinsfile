@@ -4,14 +4,14 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo '1. Recuperation du code depuis GitHub'
-                bat 'dir'
+                sh 'ls -la'
             }
         }
         stage('Build') {
             steps {
                 echo '2. Construction du projet Hotel'
-                bat 'dir Backend'
-                bat 'dir Frontend'
+                sh 'ls -la Backend'
+                sh 'ls -la Frontend'
             }
         }
         stage('Test') {
